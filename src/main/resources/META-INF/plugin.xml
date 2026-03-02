@@ -1,0 +1,17 @@
+<idea-plugin>
+    <id>com.pranjal.faaaahh</id>
+    <name>BuildFailSound</name>
+    <version>1.0-SNAPSHOT</version>
+    <vendor>Pranjal</vendor>
+
+    <depends>com.intellij.modules.platform</depends>
+    <depends>com.intellij.modules.androidstudio</depends>
+    <depends>org.jetbrains.android</depends>
+
+    <extensions defaultExtensionNs="com.intellij"/>
+
+    <projectListeners>
+        <listener class="com.pranjal.faaaahh.BuildFailSoundStartup"
+                  topic="com.android.tools.idea.gradle.project.build.GradleBuildListener"/>
+    </projectListeners>
+</idea-plugin>
